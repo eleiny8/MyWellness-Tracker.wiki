@@ -1,7 +1,9 @@
 Introduction
+
 SQLite is a lightweight relational database embedded into the Android OS. It is ideal for mobile apps that need local data storage without relying on constant internet connectivity. MyWellness Tracker uses SQLite to store user journal entries, mood logs, and habits even when offline, ensuring users can continue tracking their wellness regardless of network availability.
 
 Creating a Database Helper Class
+
 To create and manage an SQLite database in Android, extend the SQLiteOpenHelper class. This class helps create, upgrade, and maintain the app’s database schema.
 
 class WellnessDBHelper(context: Context) : SQLiteOpenHelper(context, "WellnessDB", null, 1) {
@@ -19,6 +21,7 @@ class WellnessDBHelper(context: Context) : SQLiteOpenHelper(context, "WellnessDB
 }
 
 CRUD Operations
+
 CRUD stands for Create, Read, Update, and Delete — the core actions used to manage data.
 
 * Create (Insert)
